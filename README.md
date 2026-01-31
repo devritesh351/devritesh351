@@ -3,6 +3,10 @@
 
 
 ## 🌐 Socials:
+## 🌐 My Portfolio
+
+🚀 **Live Site:** [ritesh-singh-portfolio.netlify.app](https://ritesh-singh-portfolio.netlify.app)
+Built with ❤️ using HTML, CSS & JavaScript
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/ritesh_20_08) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/ritesh-singh-1461a0255) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:singhritesh351@gmail.com) 
 
 # 💻 Tech Stack:
