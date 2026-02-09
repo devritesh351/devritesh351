@@ -1,7 +1,18 @@
 # 💫 About Me:
 🔭 Building a full-stack Loan Management System using Node.js, Express, React, and MySQL, with proper authentication, clean APIs, and cloud-ready deployment.<br><br>👯 I’m looking to collaborate on<br><br>Backend-heavy projects, especially those involving real-time processing, APIs, or fintech-style workflows.<br><br>🤝 I’m looking for help with<br><br>Optimizing backend performance, structuring large Node.js projects, and deploying scalable architectures on cloud platforms.<br><br>🌱 I’m currently learning<br><br>Advanced JavaScript, Node.js, Express, MySQL, and exploring concepts like ORMs, cloud hosting, and system design basics.<br><br>💬 Ask me about<br><br>APIs, backend architecture, database design, problem-solving, and building projects from scratch using the MERN/Node stack. Also, <br>have know how on Electronics and Communication<br><br>⚡ Fun fact<br>I don’t drink coffee… but still code like I’ve had three cups already. ☕⚡😄
 
+## 🚀 Featured Project: AssetFlow
 
+**A full-stack simulation of institutional financial trade execution.**
+*Ever wondered what happens after you click "Buy" on a stock app?*
+
+| **The App** | **Under the Hood** |
+| :--- | :--- |
+| 📊 **Visualizes Complex Logic:** See T+1 settlement cycles and State Machines in real-time. | ⚛️ **Frontend:** React 19, Vite, Tailwind |
+| 💸 **Asset Types:** Stocks, Mutual Funds, Crypto (each has unique logic). | 🔙 **Backend:** Node.js, Express, PostgreSQL |
+| 🔒 **Enterprise Security:** JWT Auth, Role-based access, Helmet, CORS. | ☁️ **DevOps:** Docker, Railway, Netlify |
+
+🔴 **[Try the Live Demo](https://investment-execution-simulator.netlify.app)** | 💻 **[View Code](https://github.com/devritesh351/investment-execution-simulator)**
 ## 🌐 Socials:
 ## 🌐 My Portfolio
 
